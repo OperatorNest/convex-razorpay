@@ -171,7 +171,7 @@ importers:
         version: 3.0.3
       '@convex-dev/eslint-plugin':
         specifier: 5.0.0
-        version: 5.0.0(@typescript/typescript6@6.0.2)(convex@1.46.0)(eslint@10.12.0(jiti@2.7.0))
+        version: 5.0.0(@typescript/typescript6@6.0.2)(convex@1.48.0)(eslint@10.12.0(jiti@2.7.0))
       '@edge-runtime/vm':
         specifier: 5.0.0
         version: 5.0.0
@@ -182,14 +182,14 @@ importers:
         specifier: 5.0.3
         version: 5.0.3(vitest@5.0.3)
       convex:
-        specifier: 1.46.0
-        version: 1.46.0
+        specifier: 1.48.0
+        version: 1.48.0
       convex-helpers:
         specifier: 0.1.128
-        version: 0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0)(zod@4.6.5)
+        version: 0.1.128(@typescript/typescript6@6.0.2)(convex@1.48.0)(zod@4.6.5)
       convex-test:
         specifier: 0.0.61
-        version: 0.0.61(convex@1.46.0)
+        version: 0.0.61(convex@1.48.0)
       knip:
         specifier: 6.41.0
         version: 6.41.0
@@ -1460,8 +1460,8 @@ packages:
     peerDependencies:
       convex: ^1.43.0
 
-  convex@1.46.0:
-    resolution: {integrity: sha512-dhBwDQTZDOhi5SUGAX17EWNehCdNq6/UFrSL0eLZuGfMkdsQbCVWVRZCzbZ5CF+/pgvoGxtApbEoTSipqL4JTw==}
+  convex@1.48.0:
+    resolution: {integrity: sha512-M9jEgTvCN8ziP/VgQQUH+j0ijM7g+NmQd8tFlvETK8/HMC/aaqHZwcu4hBO30X5DV2VIyYK4mOoLQGIb1766ew==}
     engines: {node: '>=20.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -2249,11 +2249,11 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@convex-dev/eslint-plugin@5.0.0(@typescript/typescript6@6.0.2)(convex@1.46.0)(eslint@10.12.0(jiti@2.7.0))':
+  '@convex-dev/eslint-plugin@5.0.0(@typescript/typescript6@6.0.2)(convex@1.48.0)(eslint@10.12.0(jiti@2.7.0))':
     dependencies:
       '@typescript-eslint/types': 8.58.2
       '@typescript-eslint/utils': 8.58.2(@typescript/typescript6@6.0.2)(eslint@10.12.0(jiti@2.7.0))
-      convex: 1.46.0
+      convex: 1.48.0
     transitivePeerDependencies:
       - eslint
       - supports-color
@@ -2948,18 +2948,18 @@ snapshots:
 
   chai@6.3.0: {}
 
-  convex-helpers@0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0)(zod@4.6.5):
+  convex-helpers@0.1.128(@typescript/typescript6@6.0.2)(convex@1.48.0)(zod@4.6.5):
     dependencies:
-      convex: 1.46.0
+      convex: 1.48.0
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
       zod: 4.6.5
 
-  convex-test@0.0.61(convex@1.46.0):
+  convex-test@0.0.61(convex@1.48.0):
     dependencies:
-      convex: 1.46.0
+      convex: 1.48.0
 
-  convex@1.46.0:
+  convex@1.48.0:
     dependencies:
       esbuild: 0.27.0
       prettier: 3.9.9
